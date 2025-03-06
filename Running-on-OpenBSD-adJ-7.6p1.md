@@ -1,14 +1,12 @@
- npx @celo/celo-composer@latest create
+`npx @celo/celo-composer@latest create`
 
 worked without choosing template
 
 
 But after
-yarn dev dosnt exist
+`yarn dev` as the instructions show, doesnt exist
 
-yarn react-app:dev
-
-produced
+`yarn react-app:dev` produced
 ```
  ⚠ Trying to load next-swc for unsupported platforms openbsd/x64                
    Downloading swc package @next/swc-wasm-nodejs... to /home/vtamara/.cache/next-swc                                                                            
