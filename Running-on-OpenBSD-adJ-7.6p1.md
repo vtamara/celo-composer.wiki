@@ -1,6 +1,6 @@
  npx @celo/celo-composer@latest create
 
-worked
+worked without choosing template
 
 
 But after
@@ -24,4 +24,19 @@ Import trace for requested module:
 ../../node_modules/@rainbow-me/rainbowkit/dist/index.js                         
 ./providers/AppProvider.tsx
 Done in 73.94s.                     
+```
+
+
+npx @celo/celo-composer@latest create
+
+choosing as template miniPay worked but
+
+```
+ % yarn react-app:dev
+yarn run v1.22.22
+$ yarn workspace @celo-composer-minipay-template/react-app dev
+error Unknown workspace "@celo-composer-minipay-template/react-app".
+info Visit https://yarnpkg.com/en/docs/cli/workspace for documentation about this command.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 ```
