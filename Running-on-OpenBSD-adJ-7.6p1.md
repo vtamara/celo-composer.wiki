@@ -128,4 +128,4 @@ on Linux starts and browsing localhost:3000
 CollectWallet didn't work.
 
 
-```
+On adJ new project worked with newer next: y remove next; y add next
