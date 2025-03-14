@@ -78,3 +78,36 @@ Import trace for requested module:
 <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: RangeError: Array buffer allocation failed                                                   
 Done in 1173.53s.         
 ```
+
+Updating `wagmi` and `@wagmi/connector` helps but after browsing localhost:3000 also fails
+
+On linux on browser screen:
+
+![image](https://github.com/user-attachments/assets/371c10a8-47f7-44d9-bd1a-5fe3b5539b06)
+
+
+On adJ on terminal with:
+```sh
+% y dev               
+yarn run v1.22.22                                                                                                                                               
+$ next dev                                                                                                                                                      
+   ▲ Next.js 15.2.2                                                             
+   - Local:        http://localhost:3000                          
+   - Network:      http://192.168.0.33:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ⚠ Trying to load next-swc for unsupported platforms openbsd/x64
+ ✓ Ready in 2.6s
+ ○ Compiling / ...
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: RangeError: Array buffer allocation failed
+
+
+#
+# Fatal error in , line 0
+# Fatal process out of memory: Zone
+#
+#
+```
+But running first with `ulimit -d 127000000` will produce the same result of Linux.
+
