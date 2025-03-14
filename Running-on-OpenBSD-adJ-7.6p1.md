@@ -111,3 +111,21 @@ $ next dev
 ```
 But running first with `ulimit -d 127000000` will produce the same result of Linux.
 
+
+Starting new wagmi project following the instructions of https://wagmi.sh/react/getting-started doesn't advance much on OpenBSD:
+
+```
+✓ Starting...
+ ⚠ Trying to load next-swc for unsupported platforms openbsd/x64
+ ⨯ Failed to load SWC binary for openbsd/x64, see more info here: https://nextjs.org/docs/messages/failed-loading-swc
+```
+
+on Linux starts and browsing localhost:3000
+
+![image](https://github.com/user-attachments/assets/0205cd3a-b2ad-493a-b5e0-b99d7ef9b57e)
+
+
+CollectWallet didn't work.
+
+
+```
