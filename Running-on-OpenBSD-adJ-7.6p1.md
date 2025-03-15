@@ -144,3 +144,12 @@ yarn remove x; yarn add x
 *  @types/react @types/react-dom
 
 The file .. was modified analyzing the operation of the rainbow example.
+
+
+next.js describes itself as a react framework
+
+wagmi are react hooks to work with ethereum based blockchains
+
+rainbowkit are visual components (for react and vue) to work with ethereum wallets.
+
+
