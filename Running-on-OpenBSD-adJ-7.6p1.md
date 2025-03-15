@@ -135,3 +135,9 @@ Opera ejemplo de ranbowkit
 
 
 Se usa para guiar actualizacion:
+
+yarn remove x; yarn add x
+* @rainbow-me/rainbowkit
+* next
+* react react-dom
+* viem
