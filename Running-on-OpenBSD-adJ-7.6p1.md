@@ -142,3 +142,5 @@ yarn remove x; yarn add x
 * react react-dom
 * viem
 *  @types/react @types/react-dom
+
+The file .. was modified analyzing the operation of the rainbow example.
