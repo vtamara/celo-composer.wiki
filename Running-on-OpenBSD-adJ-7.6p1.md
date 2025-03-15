@@ -141,3 +141,4 @@ yarn remove x; yarn add x
 * next
 * react react-dom
 * viem
+*  @types/react @types/react-dom
