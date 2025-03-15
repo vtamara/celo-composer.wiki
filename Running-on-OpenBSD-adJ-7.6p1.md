@@ -152,4 +152,4 @@ wagmi are react hooks to work with ethereum based blockchains
 
 rainbowkit are visual components (for react and vue) to work with ethereum wallets.
 
-
+WE tried by following upgrade instructions of https://www.rainbowkit.com/docs/migration-guide
