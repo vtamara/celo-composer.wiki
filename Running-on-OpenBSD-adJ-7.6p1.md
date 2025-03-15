@@ -129,3 +129,9 @@ CollectWallet didn't work.
 
 
 On adJ new project worked with newer next: y remove next; y add next
+
+
+Opera ejemplo de ranbowkit
+
+
+Se usa para guiar actualizacion:
