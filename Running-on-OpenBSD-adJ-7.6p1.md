@@ -190,6 +190,33 @@ y dev
 [Error: `turbo.createProject` is not supported by the wasm bindings.]
 ```
 
+Without turbo...
+```
+ ⨯ app/layout.tsx                                                                                                                                               
+An error occurred in `next/font`.                                                                                                                               
+                                                                                                                                                                
+Error: Unsupported OS: openbsd, architecture: x64                                                                                                               
+    at Object.<anonymous> (/home/vtamara/comp/js/n15-ntp/node_modules/@tailwindcss/oxide/index.js:303:11)
+
+```
+
+Problem with tailwindcss
+
+Without turbopack and withouth tailwindcss works!
+
+Followed https://www.rainbowkit.com/docs/installation to add Rainbowkit:
+
+npm install @rainbow-me/rainbowkit wagmi viem@2.x @tanstack/react-query
 
 
+```
+
+```
+
+
+At selah works but not at desarrollo2.  I see difference in node version:
+20.18.2
+20.17.0
+
+Updating desarrollo2
 
