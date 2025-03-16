@@ -159,10 +159,10 @@ Part of the problem is that RainbowKit generates an example program that uses Ne
 
 We try to convert the rainbow example from 12 to 13 using that guide.
 
-We tried to move We find that getDefaultConfig() must be called from client with this error message:
+After we began to add functionality of celo-composer to that working example by renaming directories and adding files and testing after each smal change.
 
+Finally we compared with the celo-composer application and applied the necessary changes.
 
-I transformed the RainboKit application from Next 12 to Next 13 and after I began to convert it to the celo-composer app by rename directory and adding files and testing after each smal change.
 
 
 
