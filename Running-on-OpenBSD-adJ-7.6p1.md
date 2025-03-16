@@ -155,6 +155,14 @@ rainbowkit are visual components (for react and vue) to work with ethereum walle
 WE tried by following upgrade instructions of https://www.rainbowkit.com/docs/migration-guide
 
 
-Part of the problem is that RainbowKit generates example program that uses Next 12, and the celo-composer uses Next 13.  The change between one and the other is migration from pages to app as described at: https://nextjs.org/docs/app/building-your-application/upgrading/app-router-migration#step-3-migrating-nexthead
+Part of the problem is that RainbowKit generates an example program that uses Next 12, and the celo-composer uses Next 13.  The change between one and the other is migration from pages (client generated) to app (server generated) as described at: https://nextjs.org/docs/app/building-your-application/upgrading/app-router-migration#step-3-migrating-nexthead
 
 We try to convert the rainbow example from 12 to 13 using that guide.
+
+We tried to move We find that getDefaultConfig() must be called from client with this error message:
+
+
+I transformed the RainboKit application from Next 12 to Next 13 and after I began to convert it to the celo-composer app by rename directory and adding files and testing after each smal change.
+
+
+
