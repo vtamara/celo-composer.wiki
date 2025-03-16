@@ -153,3 +153,8 @@ wagmi are react hooks to work with ethereum based blockchains
 rainbowkit are visual components (for react and vue) to work with ethereum wallets.
 
 WE tried by following upgrade instructions of https://www.rainbowkit.com/docs/migration-guide
+
+
+Part of the problem is that RainbowKit generates example program that uses Next 12, and the celo-composer uses Next 13.  The change between one and the other is migration from pages to app as described at: https://nextjs.org/docs/app/building-your-application/upgrading/app-router-migration#step-3-migrating-nexthead
+
+We try to convert the rainbow example from 12 to 13 using that guide.
