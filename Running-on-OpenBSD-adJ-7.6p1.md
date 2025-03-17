@@ -231,6 +231,7 @@ Finally we noted other problem with workspaces and next+wagmi+rainbowkit.   If w
 
 WagmiProviderNotFoundError: `useConfig` must be used within `WagmiProvider`.
 
+![image](https://github.com/user-attachments/assets/b7efb11d-b2ed-4463-a1be-9ca848627e07)
 
 
 A bug should be filed somewhere meanwhile we disable workspaces.
