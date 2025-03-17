@@ -283,4 +283,7 @@ cp -rf ../ccfix/packages/react-app/* .
 
 We took as an independent project pakcages/react-app and updated the structure better for next > 13, react 19, wagmi 
 
+----
+
+The main repository creates the create script with yarn build in dist/commands/create.js
 
