@@ -236,3 +236,17 @@ WagmiProviderNotFoundError: `useConfig` must be used within `WagmiProvider`.
 A bug should be filed somewhere meanwhile we disable workspaces.
 
 To find where is the problem with workspaces I begin to inject other applications that replace react-app.
+
+A minimal next application is created with: `px create-next-app@latest`  without Turbopack neither tailwindcss.  It is tested in a separate  directory and it works. We move it to replac packages/react-app in a project created with celo-composer and remove node-modules and .next.  Then run `yarn install`  form packages/react-app and then yarn dev. and it works.
+
+So is an specific problem of the combination 
+
+We try just with wagmi with:
+
+npx create-wagmi@latest --template next
+
+It creates a project that uses next 14 that doesnt support OpenBSD, but at least uses app, we udpated to  next 15 with yarn add next@latest
+
+Problems:
+
+* Rainbowkit creates new project with next 12 and its directory structure is for that version
