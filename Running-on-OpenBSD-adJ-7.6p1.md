@@ -266,12 +266,16 @@ The branch cc2.0.2 is the default generated with `npx @celo/celo-composer@latest
 
 ![image](https://github.com/user-attachments/assets/fb803a25-22c5-4927-a249-08002f1ef6b2)
 
-It is a minimal project with workspaces and the workspace packages/react-app is a minimal react application that uses: next 15, react 18, wagmi 2.12 and Rainbowkit 2.2.  However it doesn't work because:
+It is a minimal project with workspaces with the workspace packages/react-app being a a minimal application that uses: next 15, react 18, wagmi 2.12 and Rainbowkit 2.2.  However it doesn't work because:
 * It uses old connectors of wagmi and rainbowkit
-* Its structure as next project has issues with wagmi that should be client side while the layout and initial are server rendered.
+* Its structure as next>13 project (with routes in the directory `app` has issues with wagmi because `useAccount` has to be used in a separate fil than `WagmiProvider` ---otherwise it produces the error `useConfig must be used within WagmiProvider`.
 * There are problems between wagmi and workspaces
 
-The branch upr
+The branch worksisolated improves corrected the problems of connectors and structure (we did it by moving packages/react as an independente project and reading the migration guides of wagmi, rainbowkit and next) but will fail with workspaces. We reported prolbem with this one compared to main.
+
+The branch `main` solves temporarely the final problem with workspaces by disabling them.
+
+The branch worksisolated 
 
 mkdir ccfix-r-isolated
 cd ccfix-r-isolated 
