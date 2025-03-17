@@ -40,7 +40,12 @@ info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this comm
 ```
 
 
-Following better the instructions:
+Following better the instructions with default answers:
+
+
+npx @celo/celo-composer@latest create
+
+![image](https://github.com/user-attachments/assets/fb803a25-22c5-4927-a249-08002f1ef6b2)
 
 ```
 cd packages/react-app
