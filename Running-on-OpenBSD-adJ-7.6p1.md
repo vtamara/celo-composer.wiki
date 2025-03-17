@@ -247,6 +247,9 @@ npx create-wagmi@latest --template next
 
 It creates a project that uses next 14 that doesnt support OpenBSD, but at least uses app, we udpated to  next 15 with yarn add next@latest
 
-Problems:
+Difficulties:
 
 * Rainbowkit creates new project with next 12 and its directory structure is for that version
+* Wagmi crates new projets with next 14 that will not work right away with next 15
+
+We propose the problem in wagmi, using the project:  
