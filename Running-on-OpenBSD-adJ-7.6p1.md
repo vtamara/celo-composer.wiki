@@ -259,3 +259,24 @@ Difficulties:
 * Wagmi crates new projets with next 14 that will not work right away with next 15
 
 We propose the problem in wagmi, using the project:  
+
+------
+
+The branch cc2.0.2 is the default generated with `npx @celo/celo-composer@latest create` and default answers
+
+![image](https://github.com/user-attachments/assets/fb803a25-22c5-4927-a249-08002f1ef6b2)
+
+It is a minimal project with workspaces and the workspace packages/react-app is a minimal react application that uses: next 15, react 18, wagmi 2.12 and Rainbowkit 2.2.  However it doesn't work because:
+* It uses old connectors of wagmi and rainbowkit
+* Its structure as next project has issues with wagmi that should be client side while the layout and initial are server rendered.
+* There are problems between wagmi and workspaces
+
+The branch upr
+
+mkdir ccfix-r-isolated
+cd ccfix-r-isolated 
+cp -rf ../ccfix/packages/react-app/* .
+
+We took as an independent project pakcages/react-app and updated the structure better for next > 13, react 19, wagmi 
+
+
