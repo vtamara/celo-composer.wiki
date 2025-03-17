@@ -227,7 +227,11 @@ If useAccount is used in the same file where WagmiProvider is used it produces t
 ```
 That is why it is necessary to use a differente file, in our case home-page.tsx with useConfig while WagmiProvide is used in page.tsx.
 
-Finally we noted other problem with workspaces and next+wagmi+rainbowkit.   If we move the react-app directory outside and run yarn install; yarn dev it works but inside packages/react-app as workspace will fail.
+Finally we noted other problem with workspaces and next+wagmi+rainbowkit.   If we move the react-app directory outside and run yarn install; yarn dev it works but inside packages/react-app as workspace will fail with:
+
+WagmiProviderNotFoundError: `useConfig` must be used within `WagmiProvider`.
+
+
 
 A bug should be filed somewhere meanwhile we disable workspaces.
 
